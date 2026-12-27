@@ -1,0 +1,8 @@
+.local/
+.orca/
+__pycache__/
+.env
+.DS_Store
+vault/.stfolder/
+vault/.stversions/
+vault/.obsidian/workspace*.json
